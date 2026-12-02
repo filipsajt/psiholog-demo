@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marta Vrbaški, geštalt psihoterapeutkinja u Beogradu</title>
+<meta name="description" content="Psihoterapija za odrasle i parove, uživo na Vračaru i onlajn. Prvi razgovor traje dvadeset minuta i besplatan je.">
+<meta name="theme-color" content="#f2b9a7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='18' rx='11' ry='12' fill='%236a3560'/%3E%3Cpath d='M16 7c1-4 4-6 8-6-1 4-4 6-8 6z' fill='%236d7a45'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="styles.css?v=4">
+<script src="script.js?v=4" defer></script>
+</head>
+<body>
+<a class="skip" href="#sadrzaj">Pređi na sadržaj</a>
+
+<header class="hero" id="vrh">
+  <div class="sun" aria-hidden="true"></div>
+  <svg class="hero-sky" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#e2a09c" d="M0 190C160 120 300 150 470 110S800 40 980 92s300 10 460-34v342H0z"/>
+    <path fill="#b9748c" d="M0 262c190-70 360-18 560-62s330-84 540-42 220 34 340 0v242H0z"/>
+    <path fill="#83476f" d="M0 330c240-84 430 4 690-50s420-76 750-30v150H0z"/>
+  </svg>
+  <canvas class="tree" data-tree="blossom" aria-hidden="true"></canvas>
+  <canvas class="petals" aria-hidden="true"></canvas>
+  <svg class="hero-ground" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="var(--page)" d="M0 62c210-52 420 36 690 10s470-70 750-18v66H0z"/>
+  </svg>
+
+  <nav class="nav" aria-label="Glavna navigacija">
+    <a class="mark" href="#vrh">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="19" rx="11" ry="12" fill="currentColor"/><path d="M16 8c1-4 4-6 8-6-1 4-4 6-8 6z" fill="var(--leaf)"/></svg>
+      Marta Vrbaški
+    </a>
+    <ul class="nav-links">
+      <li><a href="#o-meni">O meni</a></li>
+      <li><a href="#pocetak">Prvi razgovor</a></li>
+      <li><a href="#cene">Cene</a></li>
+      <li><a href="#pitanja">Pitanja</a></li>
+    </ul>
+    <a class="btn btn-small" href="#kontakt">Javite se</a>
+  </nav>
+
+  <div class="hero-text">
+    <h1>Neke stvari se izgovore tek kad neko stvarno sluša.</h1>
+    <p>Ja sam Marta, geštalt psihoterapeutkinja. Radim sa odraslima i parovima, uživo na Vračaru i onlajn.</p>
+    <a class="btn" href="#kontakt">Javite se</a>
+  </div>
+</header>
+
+<main id="sadrzaj">
+
+<section class="voices wrap" aria-labelledby="h-voices">
+  <div class="voices-head">
+    <h2 id="h-voices">S čim ljudi dolaze</h2>
+    <p>Izaberite rečenicu koja vam je najbliža. Izmišljene su, ali osećaj možda poznajete.</p>
+  </div>
+  <ul class="voice-list">
+    <li>
+      <button type="button" aria-expanded="true" aria-controls="v1">„Budim se u četiri i ne mogu da ugasim glavu.“</button>
+      <div class="voice-panel" id="v1">
+        <h3>Anksioznost i nesanica</h3>
+        <p>Četiri ujutru retko počinje u četiri ujutru. Gledamo šta se dešava u telu i u danu pre te noći, i učimo da primetite napetost dok je još mala.</p>
+        <p>Tek onda ima smisla pitati šta ona pokušava da vam kaže.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="v2">„Svi misle da sam dobro.“</button>
+      <div class="voice-panel" id="v2" hidden>
+        <h3>Iscrpljenost</h3>
+        <p>Kad dugo držite sve pod kontrolom, spolja se ne vidi koliko to košta. Ovde ne morate da budete dobro.</p>
+        <p>Polazimo od toga šta sve nosite sami i šta od toga može da se spusti.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="v3">„Stalno se svađamo oko iste stvari.“</button>
+      <div class="voice-panel" id="v3" hidden>
+        <h3>Rad sa parovima</h3>
+        <p>Svađa oko sudova skoro nikad nije svađa oko sudova. Sa parovima usporavam razgovor dok ne čujete šta druga osoba zapravo traži.</p>
+        <p>I šta vi tražite od nje.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="v4">„Prošlo je godinu dana, a meni i dalje fali.“</button>
+      <div class="voice-panel" id="v4" hidden>
+        <h3>Gubitak</h3>
+        <p>Tugovanje nema rok i ne pokušavam da ga ubrzam. Pravimo mesto za ono što je ostalo neizgovoreno.</p>
+        <p>Život se polako širi oko gubitka, a da on ne mora da nestane.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="v5">„Ne znam da li mi je dovoljno loše da dođem.“</button>
+      <div class="voice-panel" id="v5" hidden>
+        <h3>Nedoumica</h3>
+        <p>Ne mora da bude loše. Dovoljno je da vas nešto žulja, da se ponavlja ili da želite bolje da se razumete.</p>
+        <p>Ako terapija nije ono što vam treba, reći ću vam to već na prvom razgovoru.</p>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<section class="breath" aria-labelledby="h-breath">
+  <svg class="edge edge-top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--page)" d="M0 0h1440v46c-260 70-470-18-760 18S210 110 0 48z"/></svg>
+  <div class="wrap breath-grid">
+    <div class="breath-text">
+      <h2 id="h-breath">Jedan minut, pet udisaja</h2>
+      <p>Šljiva raste dok udišete i smiruje se dok izdišete. Dišite na nos, koliko vam prija. Ako vam se zavrti u glavi, vratite se svom ritmu.</p>
+      <button class="btn btn-light" type="button" id="breath-btn">Počni vežbu</button>
+      <ol class="breath-count" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol>
+    </div>
+    <div class="breath-stage">
+      <div class="plum" id="plum">
+        <svg viewBox="0 0 400 430" aria-hidden="true">
+          <defs>
+            <radialGradient id="pg" cx=".36" cy=".3" r=".85"><stop offset="0" stop-color="#b89fc4"/><stop offset=".35" stop-color="#8f5c8d"/><stop offset=".75" stop-color="#632f5c"/><stop offset="1" stop-color="#4a2148"/></radialGradient>
+            <radialGradient id="pb" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e6dcf0" stop-opacity=".55"/><stop offset="1" stop-color="#e6dcf0" stop-opacity="0"/></radialGradient>
+          </defs>
+          <path d="M204 66c-2-24 6-42 22-56" fill="none" stroke="#2a1029" stroke-width="8" stroke-linecap="round"/>
+          <g class="leaf"><path d="M212 46c22-34 62-46 104-34-14 38-56 58-104 34z" fill="#8c9a5b"/><path d="M214 45c34-6 64-18 98-31" fill="none" stroke="#6d7a45" stroke-width="2.5"/></g>
+          <path d="M200 62c96-14 168 68 162 178-5 100-78 170-164 170S40 338 38 236C36 128 112 50 200 62z" fill="url(#pg)"/>
+          <ellipse cx="138" cy="162" rx="80" ry="62" fill="url(#pb)" transform="rotate(-32 138 162)"/>
+          <path d="M204 66c34 84 34 230-4 338" fill="none" stroke="#4a2148" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="breath-label"><span id="breath-phase" aria-live="polite">Kad ste spremni</span><span id="breath-sec" aria-hidden="true"></span></div>
+    </div>
+  </div>
+  <svg class="edge edge-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--page)" d="M0 120V70c250-74 450 22 730-8s440-66 710 4v54z"/></svg>
+</section>
+
+<section class="about wrap" id="o-meni" aria-labelledby="h-about">
+  <figure class="portrait">
+    <svg viewBox="0 0 520 600" role="img" aria-label="Ilustracija sobe: dve fotelje okrenute jedna ka drugoj pored prozora">
+      <clipPath id="blob"><path d="M262 8c142-10 246 98 250 250 4 168-62 332-246 334C92 594 10 462 10 296 10 142 112 18 262 8z"/></clipPath>
+      <g clip-path="url(#blob)">
+        <path fill="#e7c3c6" d="M0 0h520v600H0z"/>
+        <path fill="#8a5079" d="M0 440h520v160H0z"/>
+        <path fill="#fbe0cb" d="M150 70c0-10 8-16 18-16h184c10 0 18 6 18 16v250H150z"/>
+        <circle class="room-sun" cx="300" cy="190" r="44" fill="#fff3e6"/>
+        <path fill="#e2a09c" d="M150 262c60-40 130-10 220-40v98H150z"/>
+        <path fill="#b9748c" d="M150 296c80-30 140 0 220-18v42H150z"/>
+        <path fill="none" stroke="#5a2c54" stroke-width="7" d="M260 54v266M150 190h220M150 320h220M150 54h220v266H150z"/>
+        <path class="curtain" fill="#f6ddd5" d="M96 34c60 10 64 70 56 150s10 150-14 206H74c10-120 0-240 22-356z"/>
+        <path class="curtain curtain-r" fill="#f6ddd5" d="M424 34c-60 10-64 70-56 150s-10 150 14 206h64c-10-120 0-240-22-356z"/>
+        <ellipse cx="260" cy="520" rx="236" ry="52" fill="#a86d8f"/>
+        <g fill="#42203f"><path d="M74 496l-8 46h12l12-44zM190 496l10 46h-12l-12-44zM446 496l8 46h-12l-12-44zM330 496l-10 46h12l12-44z"/></g>
+        <path fill="#5a2c54" d="M58 352c-4-40 24-62 56-58 34 4 44 34 46 78l4 58c20-8 40 0 42 22 2 30-14 48-40 50H92c-24-2-40-18-40-46 0-34 8-60 6-104z"/>
+        <path fill="#73406a" d="M100 440c30-8 68-8 92 2 6 22-4 40-26 42h-58c-16-4-20-26-8-44z"/>
+        <path fill="#5f6b3c" d="M462 352c4-40-24-62-56-58-34 4-44 34-46 78l-4 58c-20-8-40 0-42 22-2 30 14 48 40 50h74c24-2 40-18 40-46 0-34-8-60-6-104z"/>
+        <path fill="#7a874f" d="M420 440c-30-8-68-8-92 2-6 22 4 40 26 42h58c16-4 20-26 8-44z"/>
+        <path fill="#42203f" d="M236 470h48v8h-48zM256 478h8v54h-8z"/>
+        <g class="steam" fill="none" stroke="#fff3e6" stroke-width="3" stroke-linecap="round"><path pathLength="1" d="M251 444c-7-9 6-15 0-25s4-13 1-20"/><path pathLength="1" d="M264 444c-6-8 6-14 0-22s4-11 1-17"/></g>
+        <path fill="#fff3e6" d="M246 452h22c2 10-2 18-11 18s-13-8-11-18z"/>
+      </g>
+    </svg>
+    <figcaption>Ovde dolazi portret terapeutkinje.</figcaption>
+  </figure>
+  <div class="about-text">
+    <h2 id="h-about">Dve fotelje i dovoljno vremena</h2>
+    <p>Po obrazovanju sam psihološkinja. Geštalt me je privukao jer se ne zaustavlja na objašnjenjima: zanima ga šta se dešava sada, između dvoje ljudi koji razgovaraju.</p>
+    <p>Neću vam davati savete za život koji ne živim. Postavljaću pitanja, primećivaću ono što vam je možda promaklo i reći ću vam iskreno kad nešto ne razumem.</p>
+    <dl>
+      <div><dt>Obrazovanje</dt><dd>Master psihologije, Filozofski fakultet u Beogradu</dd></div>
+      <div><dt>Edukacija</dt><dd>Četvorogodišnja edukacija iz geštalt psihoterapije</dd></div>
+      <div><dt>Praksa</dt><dd>Od 2014. godine, pod redovnom supervizijom</dd></div>
+      <div><dt>Jezici</dt><dd>Srpski i engleski</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="start" id="pocetak" aria-labelledby="h-start">
+  <div class="wrap">
+    <h2 id="h-start">Od poruke do prve seanse</h2>
+    <ol class="steps">
+      <li>
+        <svg class="s-bud" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 120V66" stroke="#5a2c54" stroke-width="6" stroke-linecap="round"/><path d="M60 88c14-4 24-14 26-28-16 0-26 10-26 28z" fill="#6d7a45"/><path d="M60 72c-18-8-20-34 0-50 20 16 18 42 0 50z" fill="#f09f8c"/><path d="M60 72c-9-8-10-30 0-50" fill="none" stroke="#c9706d" stroke-width="2.5"/></svg>
+        <h3>Javite se</h3>
+        <p>Pozovite ili pošaljite poruku. Dovoljna je jedna rečenica, a odgovaram najkasnije narednog radnog dana.</p>
+      </li>
+      <li>
+        <svg class="s-bloom" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 120V60" stroke="#5a2c54" stroke-width="6" stroke-linecap="round"/><path d="M60 100c-14-2-24-10-28-24 16-2 28 8 28 24z" fill="#6d7a45"/><g fill="#fff6f0" stroke="#f0b3a4" stroke-width="2"><circle cx="60" cy="27" r="17"/><circle cx="80" cy="42" r="17"/><circle cx="72" cy="65" r="17"/><circle cx="48" cy="65" r="17"/><circle cx="40" cy="42" r="17"/></g><circle cx="60" cy="48" r="11" fill="#f09f8c"/></svg>
+        <h3>Razgovaramo dvadeset minuta</h3>
+        <p>Telefonom i besplatno. Kažete šta vas muči, pitate šta vas zanima i vidimo da li sam prava osoba za vas.</p>
+      </li>
+      <li>
+        <svg class="s-fruit" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 0v34" stroke="#5a2c54" stroke-width="6" stroke-linecap="round"/><path d="M62 24c8-16 24-22 42-18-6 18-24 26-42 18z" fill="#6d7a45"/><path d="M60 32c28-4 44 20 42 46-2 24-20 40-42 40S18 100 18 76c0-26 16-48 42-44z" fill="#6a3560"/><ellipse cx="42" cy="62" rx="11" ry="17" fill="#b89fc4" opacity=".7" transform="rotate(24 42 62)"/></svg>
+        <h3>Dolazite na prvu seansu</h3>
+        <p>Traje pedeset minuta i ništa ne morate da pripremite. Na kraju zajedno odlučujemo da li i koliko često nastavljamo.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="prices wrap" id="cene" aria-labelledby="h-prices">
+  <div>
+    <h2 id="h-prices">Cene</h2>
+    <p>Plaćate posle seanse, gotovinom ili na račun. Ako vam cena stoji na putu, recite mi: nekoliko termina mesečno čuvam po sniženoj ceni.</p>
+  </div>
+  <dl class="price-list">
+    <div><dt>Prvi razgovor <span>20 minuta, telefonom</span></dt><dd>Besplatno</dd></div>
+    <div><dt>Individualna seansa <span>50 minuta, uživo ili onlajn</span></dt><dd>5.500 RSD</dd></div>
+    <div><dt>Seansa za par <span>75 minuta, uživo</span></dt><dd>8.000 RSD</dd></div>
+  </dl>
+</section>
+
+<section class="faq wrap" id="pitanja" aria-labelledby="h-faq">
+  <h2 id="h-faq">Pitanja pre prvog dolaska</h2>
+  <div class="faq-list">
+    <details><summary>Da li sve ostaje među nama?</summary><p>Da. Izuzetak je samo situacija u kojoj postoji neposredna opasnost po vaš ili tuđi život, i o tome razgovaramo na samom početku.</p></details>
+    <details><summary>Šta ako ne znam odakle da krenem?</summary><p>Većina ljudi ne zna. Krećemo od onoga što je tog dana najglasnije, pa makar to bila nervoza što ste došli.</p></details>
+    <details><summary>Koliko traje terapija?</summary><p>Zavisi od toga s čim dolazite. Nekome je dovoljno desetak susreta, neko ostaje duže od godinu dana. Svakih nekoliko meseci zajedno proveravamo da li vam rad pomaže.</p></details>
+    <details><summary>Da li prepisujete lekove?</summary><p>Ne, to radi psihijatar. Ako mislim da bi vam takav pregled koristio, reći ću vam otvoreno i objasniti zašto.</p></details>
+    <details><summary>Da li onlajn seansa vredi isto?</summary><p>Za većinu tema da. Potrebni su vam mirna soba, slušalice i stabilna veza. Sa parovima radim samo uživo.</p></details>
+    <details><summary>Šta ako moram da otkažem?</summary><p>Javite dan ranije i termin se ne naplaćuje. Kasnije od toga naplaćujem punu cenu, osim kad je u pitanju nešto što niste mogli da predvidite.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="kontakt">
+  <svg class="edge edge-top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--page)" d="M0 0h1440v46c-260 70-470-18-760 18S210 110 0 48z"/></svg>
+  <svg class="contact-hills" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#57305a" d="M0 150c210-80 380-10 600-60s420-60 840 0v210H0z"/>
+    <path fill="#2c122c" d="M0 226c260-70 460 0 720-34s440-52 720 2v106H0z"/>
+  </svg>
+  <canvas class="tree" data-tree="fruit" aria-hidden="true"></canvas>
+  <div class="wrap contact-body">
+    <h2>Dovoljna je jedna rečenica.</h2>
+    <a class="phone" href="tel:+381600000000">060 000 00 00</a>
+    <ul class="contact-links">
+      <li><a class="btn btn-light" href="https://wa.me/381600000000">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.4 18.9z"/></svg>WhatsApp</a></li>
+      <li><a class="btn btn-light" href="viber://chat?number=%2B381600000000" data-app="Viber" data-copy="060 000 00 00">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v11h-7l-4 4v-4H5z"/></svg>Viber</a></li>
+      <li><a class="btn btn-light" href="mailto:marta@martavrbaski.rs?subject=Prvi%20razgovor" data-app="Mejl" data-copy="marta@martavrbaski.rs">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>Mejl</a></li>
+    </ul>
+    <div class="contact-note" role="status"></div>
+    <p class="where">Vračar, Beograd. Ponedeljak do petak, od 10 do 19 časova.</p>
+    <div class="foot">
+      <p class="crisis">Ako vam je potrebna pomoć odmah, pozovite 194. Centar Srce prima besplatne i anonimne pozive na <a href="tel:0800300303">0800 300 303</a>, obično od 14 do 23 časa.</p>
+      <p>Primer sajta. Osoba, biografija, kontakt i cene su izmišljeni.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
